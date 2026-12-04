@@ -90,7 +90,7 @@ Uses LangChain's `RunnableBranch` to select the appropriate Writer Agent based o
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/mdzubayereashraf/AI-Powered-LinkedIn-Post-Generator.git
 ```
 
 ```bash
